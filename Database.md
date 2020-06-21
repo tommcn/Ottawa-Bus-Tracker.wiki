@@ -1,4 +1,4 @@
-The database for all of the GTFS data is stored in a file called ```google_transit_oc_ottawa.db``` in the backend directory.
+The database for all of the GTFS data is stored in a file called ```google_transit_oc_ottawa.DB``` in the backend directory. (This file is not in the GitHub because it is about a gig.)
 
 The database is just an import of all the CVS files given at the [OC Transpo developer page](https://www.octranspo.com/en/plan-your-trip/travel-tools/developers/) imported using DBReader.
 
