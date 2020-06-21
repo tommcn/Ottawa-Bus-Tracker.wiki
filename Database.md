@@ -15,6 +15,7 @@ without input, send all of the stop data
 with route_id given as input: send all data about all stops on that route  
 with stop_id given as input: send all data about that stop  
 if both are given, it will just send it as it would for route_id  
+with distance given, it will look for lon and lat in the input JSON and return all stops within a distance (in decimal degrees) from the given inputs.
 
 **/time**
 
