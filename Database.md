@@ -24,3 +24,10 @@ This query will:
 without input, send pertinent data about all of the stop_times  
 with stop_id given as input: send _pertinent_ data about all of the stop_times at that stop  
 *_pertinent_ = ```route_id, route_short_name, route_type, trip_id, trip_headsign, stop_name, arrival_time, stop_sequence, direction_id```
+
+**/shapes**
+
+This query will:  
+without input, send all shape data (WARNING THIS IS ALOT OF DATA)  
+with trip_id given as input: send the shape data for that trip  
+with get_shape_id added with trip_id: send only the shape_id for the trip (in case the shape is cashed)  
