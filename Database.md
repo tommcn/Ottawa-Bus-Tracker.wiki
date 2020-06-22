@@ -5,9 +5,9 @@ The database is just an import of all the CVS files given at the [OC Transpo dev
 ## Database Queries
 
 To query the database, we provide a backend which exposes the following endpoints:
-You must send GET request with some JSON request as the body. 
+You must send GET request with some arguments. 
 
-The endpoints are:
+### The **transit database** endpoints are:
 
 **/stops**
 
@@ -15,7 +15,7 @@ This endpoint will:
 - without input, send all of the stop data  
 - with `route_id` parameter given: send all data about all stops on that route  
 - with `stop_id` parameter given: send all data about that stop  
-  - if both are given, it will just send it as it would for route_id  
+- if both are given, it will just send it as it would for route_id  
 - with `distance` given, it will look for the keys `lon` and `lat` in the input JSON and return all stops within `distance` (in decimal degrees) from the given location.
 
 **/time**
@@ -30,4 +30,29 @@ This endpoint will:
 This query will:  
 - without input, send all shape data (WARNING THIS IS ALOT OF DATA)  
 - with `trip_id` given as input: send the shape data for that trip  
-- with `get_shape_id` added with trip_id: send only the shape_id for the trip (in case the shape is cached)  
+- with `get_shape_id` added with trip_id: send only the shape_id for the trip (in case the shape is cached) 
+
+### The **user database** endpoints are:  
+
+**/adduser**
+
+This query will:
+- without a key and a user_id, return an error.  
+- with a user_id and key, add the user to the database and return nothing:  
+
+**/addfavorite**
+
+This query will:
+- without a key and a user_id, type and id, return an error.  
+``type = 0`` is stops  
+``type = 1`` is routes  
+``id`` should be equal to the data that should be added, whether it be a route_id or a stop_id
+- with all of this, add the data to the correct favourite table, return 200.  
+
+**/favorites**  
+
+This query will:
+- without a key, type and user_id, return an error.  
+- with all of the above, will send all the user's favourites depending on the type:  
+``type = 0`` is stops  
+``type = 1`` is routes  
