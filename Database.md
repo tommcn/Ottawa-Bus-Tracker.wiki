@@ -45,11 +45,11 @@ This query will:
 - with `trip_id` given as input: send the shape data for that trip  
 - with `get_shape_id` added with trip_id: send only the shape_id for the trip (in case the shape is cached) 
 
-**/routeInfo**
+**/routeStops**
 
 This query will:  
 - without input, return an error
-- with **`route`** given as input (in the form of the name of the route): send stop data for the next trip on that route
+- with **`route`** given as input (in the form of the name of the route): send stop data for the next trip on that route aswell as the ```trip_id``` that is being used for this data
 - with `offset` added with route: send not the next trip but one N trips later
 
 ### The **user database** endpoints are:  
