@@ -52,6 +52,12 @@ This query will:
 - with **`route`** given as input (in the form of the name of the route): send stop data for the next trip on that route aswell as the ```trip_id``` that is being used for this data
 - with `offset` added with route: send not the next trip but one N trips later
 
+**/polyline**
+
+This query will:  
+- without input, return an error
+- with **`shape_id`** given as input: return a polyline for that shape
+
 ### The **user database** endpoints are:  
 
 **/adduser**
