@@ -59,6 +59,7 @@ This query will:
 - with **`shape_id`** given as input: return a polyline for that shape
 
 ### The **user database** endpoints are:  
+## THESE QUERIES ARE NOT BEING USED DUE TO TECHNICAL DIFFICULTIES
 
 **/adduser**
 
