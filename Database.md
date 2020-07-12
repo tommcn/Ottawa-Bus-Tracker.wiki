@@ -23,7 +23,8 @@ This endpoint will:
 **/time**
 
 This endpoint will:  
-- without input, send pertinent data about all of the stop_times (WARNING: THIS IS ALOT OF DATA)  
+- without input, send pertinent data about 20 of the stop_times ordered by arrival time
+- with all = 1, send pertinent data about all of the stop_times ordered by arrival time (WARNING: THIS IS ALOT OF DATA) 
 - with `stop_id` given as input: send _pertinent_ data about all of the stop_times at that stop  
 *_pertinent_ = ```route_id, route_short_name, route_type, trip_id, trip_headsign, stop_name, arrival_time, stop_sequence, direction_id```
 
